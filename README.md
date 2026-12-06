@@ -1,115 +1,193 @@
-# Gabriel Ramos Cruz
-### Analista de BI Júnior · Python · SQL · Power BI · Business Intelligence
+<div align="center">
 
-Transformo dados brutos em dashboards e indicadores que apoiam decisões de negócio, cobrindo o ciclo completo — coleta, limpeza, modelagem, visualização e geração de insights — com Python, SQL, Power BI e Excel.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0D1117,50:102A43,100:0077B6&text=GABRIEL%20RAMOS%20CRUZ&fontColor=FFFFFF&fontSize=38&fontAlignY=45&desc=DATA%20ANALYTICS%20%7C%20BUSINESS%20INTELLIGENCE&descAlignY=65&descSize=15&animation=fadeIn"/>
 
-Minha abordagem é orientada a resolver problemas reais com dados: estruturo análises exploratórias, construo dashboards e entrego indicadores que apoiam decisões mais eficientes. Tenho experiência complementar em rotinas administrativas e financeiras que exigiram organização rigorosa de informações e controle de indicadores operacionais.
+<br>
 
-📍 Guarulhos – SP | 📧 gabriel.ramos.cruz079@gmail.com | 💼 Aberto a estágios em Dados e BI
+<a href="https://github.com/GabrielCruz079">
+<img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
----
+<br><br>
 
-## 🛠️ Competências Técnicas
+**DATA → INFORMATION → INTELLIGENCE → DECISIONS**
 
-**Linguagens & Bibliotecas**
+*Transformando dados complexos em soluções inteligentes para negócios.*
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Visualização & BI**
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**Ferramentas**
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+</div>
 
 ---
 
-## 🚀 Projetos de Dados
+## `01 / PROFILE`
 
-### 💉 Saúde Vacinal Brasil — *destaque*
-> **Python · MySQL · Power BI**
+Sou Gabriel Ramos Cruz, profissional com foco em **Análise de Dados e Business Intelligence**.
 
-Análise da queda de cobertura vacinal no Brasil (2015–2023) usando dados públicos reais do governo. Pipeline com MySQL, tratamento em Python e dashboard com mapa geográfico no Power BI.
+Meu objetivo é desenvolver soluções orientadas por dados, conectando tecnologia, análise e estratégia para apoiar decisões de negócio.
 
-**Insight:** queda de 96% para 71,5% de cobertura, correlacionada ao surto de sarampo de 2019.
+Tenho interesse em todo o ciclo analítico: desde a coleta e estruturação dos dados até a interpretação dos resultados e construção de dashboards.
 
-🔗 [Ver repositório](https://github.com/GabrielCruz079/saude-vacinal-brasil)
-
----
-
-### 👥 RH Analytics — Turnover
-> **Python · MySQL · Power BI · Excel**
-
-Modelagem de indicadores de rotatividade de funcionários a partir de dados sintéticos, com banco normalizado, export para Excel e dashboard executivo.
-
-**Insight:** taxa de turnover de 22,6%, custo estimado em R$ 1,2M.
-
-🔗 [Ver repositório](https://github.com/GabrielCruz079/rh_analytics)
+**Áreas de atuação e desenvolvimento:**
+- Data Analytics & Business Intelligence
+- Análise exploratória e estatística
+- SQL e gerenciamento de bancos de dados
+- Automação e processamento de dados
+- Indicadores e inteligência de negócio
 
 ---
 
-### 🏭 LogBrasil — Custo de Estoque por Filial
-> **Python · MySQL · Excel · Power BI**
+## `02 / TECHNOLOGY STACK`
 
-Análise de custo de estoque de uma distribuidora logística com 18 filiais distribuídas pelo Brasil, incluindo sazonalidade simulada e dashboard executivo.
+<div align="center">
 
-**Insight:** custo total anual de R$ 1,13 bilhão, com a região Sudeste representando 50% do total.
+| DATA ANALYSIS | DATABASE | BI & VISUALIZATION | TOOLS |
+|:---:|:---:|:---:|:---:|
+| Python | MySQL | Power BI | Git |
+| Pandas | SQL | Excel | GitHub |
+| NumPy | Data Modeling | Dashboards | VS Code |
+| Statistics | Query Analysis | Data Visualization | SAP |
 
-🔗 [Ver repositório](https://github.com/GabrielCruz079/Logistica-18-filiais-analytics)
+<br>
 
----
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode&theme=dark"/>
 
-### 🛒 Análise de Vendas — Python · SQL · Power BI
-> **Python · SQL · Excel · Power BI**
-
-EDA completa de dados de vendas, identificando padrões de demanda, sazonalidade e desempenho por produto e período, com pipeline de ETL e dashboard interativo.
-
-**Insight:** faturamento total de R$ 71K, com margem líquida de R$ 30K.
-
-🔗 [Ver repositório](https://github.com/GabrielCruz079/analise-vendas-python-sql-powerbi)
+</div>
 
 ---
 
-### 📊 Análise de Estoque — Desempenho Financeiro
-> **Python · Excel · Power BI**
+## `03 / SELECTED PROJECTS`
 
-Análise do desempenho financeiro de um portfólio de produtos com base em lucro, margem e volume de vendas, estruturando visualizações que apoiam decisões de precificação e mix de produtos.
+<div align="center">
 
-**Destaques:** limpeza e tratamento de dados · análise de rentabilidade por categoria · dashboard com KPIs financeiros
+### BUSINESS INTELLIGENCE & DATA ANALYTICS
 
-🔗 [Ver repositório](https://github.com/GabrielCruz079/analise-estoque-python)
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01. Enterprise Data Intelligence
+
+**[ACESSAR REPOSITÓRIO →](https://github.com/GabrielCruz079/Enterprise-Data-Intelligence)**
+
+Projeto principal de inteligência de dados aplicado ao varejo.
+
+- ETL e tratamento de dados.
+- Análise exploratória.
+- SQL e estruturação de dados.
+- Indicadores de desempenho.
+- Business Intelligence.
+
+`Python` `SQL` `Power BI`
+
+</td>
+<td width="50%" valign="top">
+
+### 02. Health Data Analytics
+
+**[ACESSAR REPOSITÓRIO →](https://github.com/GabrielCruz079)**
+
+Análise de indicadores de saúde pública.
+
+- Tratamento de dados.
+- Análise de indicadores.
+- Identificação de padrões.
+- Interpretação de resultados.
+
+`Python` `Statistics` `Analytics`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 03. People Analytics
+
+**[ACESSAR REPOSITÓRIO →](https://github.com/GabrielCruz079)**
+
+Inteligência analítica aplicada à gestão de pessoas.
+
+- Indicadores de RH.
+- Análise de desempenho.
+- Gestão de recursos humanos.
+- Apoio à tomada de decisão.
+
+`Python` `SQL` `BI`
+
+</td>
+<td width="50%" valign="top">
+
+### 04. Financial Analytics
+
+**[ACESSAR REPOSITÓRIO →](https://github.com/GabrielCruz079)**
+
+Estudos de dados financeiros e investimentos.
+
+- Análise de ativos.
+- Indicadores financeiros.
+- Comparação de cenários.
+- Interpretação de resultados.
+
+`Python` `Financial Data` `Analytics`
+
+</td>
+</tr>
+</table>
 
 ---
 
-### ⏳ Projeto em desenvolvimento
-> **Investimentos B3 + Cripto** — Python, MySQL e Power BI. Coleta de dados reais via Yahoo Finance (ações da B3 e criptomoedas, 2023–2024), com indicadores de retorno, volatilidade e simulação de portfólio.
+## `04 / GITHUB METRICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=GabrielCruz079&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielCruz079&layout=compact&theme=github_dark&hide_border=true"/>
+
+<br>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=GabrielCruz079&theme=github-dark-blue&hide_border=true"/>
+
+</div>
 
 ---
 
-## 📈 GitHub Stats
+## `05 / CURRENT FOCUS`
 
-![stats](https://github-readme-stats.vercel.app/api?username=GabrielCruz079&show_icons=true&theme=default&hide_border=true&count_private=true)
-![top-langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielCruz079&layout=compact&theme=default&hide_border=true)
+**Expanding Technical Knowledge**
+
+| Tecnologia | Direcionamento |
+|---|---|
+| Data Engineering | ETL, pipelines e arquitetura |
+| Advanced SQL | Consultas e modelagem |
+| Statistics | Estatística aplicada |
+| Machine Learning | Modelos preditivos |
+| Generative AI | Aplicações de IA |
 
 ---
 
-## 🎓 Formação
+## `06 / CONTACT`
 
-**Bacharelado em Ciência da Computação** · Universidade Cruzeiro do Sul — Guarulhos, SP *(em andamento)*
-Disciplinas relevantes: Algoritmos, Banco de Dados, Estrutura de Dados, Inteligência Artificial, Estatística Aplicada.
+<div align="center">
 
----
+**Vamos conectar tecnologia, dados e oportunidades.**
 
-## 📫 Contato
+<a href="https://github.com/GabrielCruz079">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabriel-ramos-50a081357)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabriel.ramos.cruz079@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GabrielCruz079)
-[![Portfólio](https://img.shields.io/badge/Portfólio-181717?style=for-the-badge&logo=github&logoColor=green)](https://gabrielcruz079.github.io/)
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<br><br>
+
+*Building intelligence through data.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,100:0D1117&height=100&section=footer"/>
+
+</div>
