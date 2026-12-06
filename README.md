@@ -7,7 +7,7 @@
 <a href="https://github.com/GabrielCruz079">
 <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github"/>
 </a>
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/gabriel-ramos-50a081357/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
